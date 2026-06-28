@@ -13,7 +13,7 @@ export const SITE_CONFIG = {
     "https://dexscreener.com/solana/FYJRvzEEhvG29K31bdFAq9rgNN6DCfZxtM514Azhpges",
   dextoolsUrl:
     "https://www.dextools.io/app/solana/pair-explorer/FYJRvzEEhvG29K31bdFAq9rgNN6DCfZxtM514Azhpges",
-  telegramUrl: "https://t.me/BULLIEVEWHALES",
+  telegramUrl: "https://t.me/+xcLcE8fmAk9jMjBh",
   twitterUrl: "https://x.com/BULLIEVEWHALES",
   communityMembers: 500,
   totalSupply: "1,000,000,000",
